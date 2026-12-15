@@ -1,10 +1,14 @@
 body {
-font-family: Arial, sans-serif;
-margin: 0;
-padding: 24px;
-line-height: 1.6;
+  background-color: #eef6ff;
+  font-family: Arial, sans-serif;
+  padding: 32px;
 }
 
-header {
-margin-bottom: 24px;
+h1 {
+  color: #1d4ed8;
+}
+
+p {
+  color: #1f2937;
+  font-size: 18px;
 }
